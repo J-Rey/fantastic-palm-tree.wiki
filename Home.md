@@ -1,6 +1,8 @@
 # Welcome to the fantastic-palm-tree wiki!
 
-### The [main README file](https://github.com/J-Rey/fantastic-palm-tree) will have the instructions on setting up for reliable renewals but here we'll also cover some highlights here for first time configuration & certificate generation in more detail.
+### The [main README file](https://github.com/J-Rey/fantastic-palm-tree) has the instructions on setting up for reliable renewals but here we'll also cover some highlights here for first time configuration & certificate generation in more detail.
+
+So the project name was a random suggestion by GitHub but since I'm in Florida I decided to go with it. Also, with this project's help it may be easy enough on getting your free TLS/SSL certificates setup where you feel like you can just relax under a palm tree on the beach afterwards & not have to worry.
 
 If your server is running on Windows then you don't need to install. Just download [the binary file to fit your architecture](https://github.com/do-know/Crypt-LE/releases) and extract it to its own folder if you prefer or just throw it in C:/Windows like we did. 
 
